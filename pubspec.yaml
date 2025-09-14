@@ -1,0 +1,53 @@
+name: ai_marketplace
+description: "An AI-powered marketplace and QR payment app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.1  # For state management
+  qr_flutter: ^4.1.0  # For QR code generation
+  qr_code_scanner: ^1.0.1  # For QR code scanning
+  shared_preferences: ^2.2.2  # For local storage
+  intl: ^0.19.0  # For formatting dates and numbers
+  flutter_chat_ui: ^1.6.8  # For chat interface
+  flutter_chat_types: ^3.6.2 # For chat message types
+  http: ^1.4.0 # For making HTTP requests
+  dio: ^5.1.1  # For advanced HTTP requests
+  uuid: ^4.3.3  # For generating unique IDs
+  google_fonts: ^6.1.0  # For custom fonts
+  logger: ^2.0.2+1  # For structured logging
+  url_launcher: ^6.3.2  # For launching URLs
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/mock/
+    - assets/images/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
